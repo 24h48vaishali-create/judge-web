@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: #e9eef5;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1{
+    text-align:center;
+    color:#1f2937;
+    margin-bottom:10px;
+    font-size:42px;
+}
+
+p{
+    text-align:center;
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+.input-section{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.input-section input{
+    flex:1;
+    padding:16px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+}
+
+.input-section input:focus{
+    border-color:#2563eb;
+}
+
+.input-section button{
+    padding:16px 28px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.input-section button:hover{
+    background:#1d4ed8;
+}
+
+.dashboard{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.panel{
+    background:#f8fafc;
+    padding:25px;
+    border-radius:16px;
+    border:1px solid #e5e7eb;
+}
+
+.panel h2{
+    color:#374151;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    padding:16px;
+    border-radius:12px;
+    margin-bottom:15px;
+    border:1px solid #e5e7eb;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card:hover{
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.score-input{
+    width:70px;
+    padding:8px;
+    text-align:center;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+}
+
+.rank{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px;
+    border-radius:12px;
+    margin-bottom:12px;
+    background:white;
+    border-left:6px solid #10b981;
+    border:1px solid #e5e7eb;
+    font-weight:bold;
+}
+
+.medal{
+    font-size:24px;
+}
+
+@media(max-width:800px){
+    .dashboard{
+        grid-template-columns:1fr;
+    }
+}

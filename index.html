@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judging App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-circle one"></div>
+    <div class="bg-circle two"></div>
+
+    <div class="container">
+        <h1>🏆 Event Judging App</h1>
+        <p>Score participants and track rankings live</p>
+
+        <div class="input-section">
+            <input type="text" id="participantName" placeholder="Enter participant name">
+            <button onclick="addParticipant()">+ Add</button>
+        </div>
+
+        <div class="dashboard">
+            <div class="panel">
+                <h2>Participants</h2>
+                <div id="participants"></div>
+            </div>
+
+            <div class="panel">
+                <h2>Leaderboard</h2>
+                <div id="leaderboard"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
